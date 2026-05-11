@@ -10,7 +10,7 @@ Nuestro equipo se encarga de asegurar la continuidad tecnológica a través de:
 * **Control de Versiones:** Implementación de flujos de trabajo en Git para garantizar la integridad del código institucional.
 
 ### 2. Infraestructura y Soporte Técnico (Hardware)
-* **Mantenimiento Preventivo/Correctivo:** Gestión de hardware especializado, incluyendo estaciones de trabajo **Dell Vostro y Optiplex**.
+* **Mantenimiento Preventivo/Correctivo:** Gestión de hardware especializado, incluyendo estaciones de trabajo **Dell Vostro **.
 * **Optimización de Recursos:** Diagnóstico y actualización de componentes (RAM, fuentes de poder, almacenamiento) para prolongar la vida útil del parque automotor informático.
 * **Redes y Conectividad:** Supervisión de la infraestructura de red para asegurar el acceso a internet en toda la institución.
 
